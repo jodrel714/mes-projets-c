@@ -1,0 +1,133 @@
+<!DOCTYPE html> // Déclare que c'est un fichier HTML5
+<html lang="fr"> // Début du site. La langue est le français
+<head> // Début de l'entête invisible
+    <meta charset="UTF-8"> // Accepte les accents français
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> // Site responsive sur téléphone
+    <title>Mr Aimé Yoka Boutique - Streetwear Brazzaville</title> // Titre onglet Google
+    <script src="https://cdn.tailwindcss.com"></script> // Charge Tailwind pour le design
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet"> // Charge les polices
+    <style> // Début CSS perso
+        body{font-family: 'Poppins', sans-serif;} // Police par défaut
+        .titre{font-family: 'Playfair Display', serif;} // Police pour les titres
+    </style> // Fin CSS perso
+</head> // Fin entête
+<body class="bg-[#FDFDFF]"> // Début de ce qu'on voit. Fond blanc cassé
+
+    <!-- HEADER --> // Menu du haut
+    <header class="bg-black shadow-lg sticky top-0 z-50"> // Header noir collé en haut
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center"> // Boite centrale
+            <h1 class="text-2xl font-bold text-yellow-400 titre">Mr Aimé Yoka <span class="text-white text-lg">Boutique</span></h1> // Nom du site
+            <a href="https://wa.me/242067140032" class="bg-yellow-400 hover:bg-yellow-500 text-black px-4 py-2 rounded-lg font-bold">WhatsApp</a> // Bouton WhatsApp
+        </div> // Fin boite
+    </header> // Fin header
+
+    <!-- HERO --> // Grande bannière
+    <section class="bg-gradient-to-r from-black to-gray-800 text-white py-24 text-center"> // Fond dégradé
+        <div class="container mx-auto px-4"> // Boite centrale
+            <h2 class="text-5xl font-bold mb-4 titre">Streetwear & Élégance</h2> // Gros titre
+            <p class="text-xl mb-6 text-gray-300">Livraison 24h à Brazzaville. Paiement à la livraison.</p> // Texte
+            <a href="#boutique" class="bg-yellow-400 text-black px-8 py-3 rounded-lg font-bold text-lg">Voir la Collection</a> // Bouton
+        </div> // Fin boite
+    </section> // Fin bannière
+
+    <!-- PRODUITS AVEC TES 8 PHOTOS --> // Début boutique
+    <section id="boutique" class="container mx-auto px-4 py-16"> // Section boutique
+        <h3 class="text-4xl font-bold text-center mb-2 titre">Nouvelle Collection</h3> // Titre
+        <p class="text-center text-gray-500 mb-10">Clique pour commander sur WhatsApp</p> // Sous-titre
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6"> // Grille 2 sur phone, 4 sur PC
+            
+            <!-- 1. Maillot 69 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition"> // Carte produit
+                <img src="https://i.ibb.co/qYqCp35z/photo1.jpg" class="w-full h-64 object-cover"> // PHOTO 1
+                <div class="p-4"> // Boite texte
+                    <h4 class="font-bold text-lg">Maillot QUICKSHOW 69</h4> // Nom
+                    <p class="text-gray-500 text-sm mb-2">Streetwear Homme</p> // Catégorie
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">20 000 FCFA</p> // Prix
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20commander%20Maillot%2069" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a> // Bouton WhatsApp
+                </div> // Fin boite texte
+            </div> // Fin carte 1
+
+            <!-- 2. Maillot Brand 10 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/60L49x1m/photo2.jpg" class="w-full h-64 object-cover"> // PHOTO 2
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">Maillot Streetwear BRAND 10</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">15 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20Maillot%20BRAND%2010" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+            <!-- 3. Ensemble Bleu Mint -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/SXx9GbW1/photo3.jpg" class="w-full h-64 object-cover"> // PHOTO 3
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">Ensemble Homme Mint</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">45 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20Ensemble%20Mint" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+            <!-- 4. Pulls Rayés -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/tw2gj3Zb/photo4.jpg" class="w-full h-64 object-cover"> // PHOTO 4
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">Pull Vintage Rayé</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">25 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20Pull%20Rayé" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+            <!-- 5. Polo Zhilian 2026 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/HDWBCLGQ/photo5.jpg" class="w-full h-64 object-cover"> // PHOTO 5
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">Polo ZHILIAN 2026</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">18 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20Polo%20ZHILIAN" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+            <!-- 6. Jeans Graphiques -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/23208wBw/photo6.jpg" class="w-full h-64 object-cover"> // PHOTO 6
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">Jean Graphique BJMF</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">22 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20Jean%20BJMF" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+            <!-- 7. T-shirt Los Angeles 79 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/JFCwydWK/photo7.jpg" class="w-full h-64 object-cover"> // PHOTO 7
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">T-shirt Los Angeles 79</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">16 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20T-shirt%20LA%2079" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+            <!-- 8. Costume Vert -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:scale-105 transition">
+                <img src="https://i.ibb.co/ycL903Qs/photo8.jpg" class="w-full h-64 object-cover"> // PHOTO 8
+                <div class="p-4">
+                    <h4 class="font-bold text-lg">Costume Classic Vert</h4>
+                    <p class="text-2xl font-bold text-yellow-600 mb-3">60 000 FCFA</p>
+                    <a href="https://wa.me/242067140032?text=Bonjour,%20je%20veux%20Costume%20Vert" class="bg-green-500 text-white w-full py-2 rounded-lg block text-center font-semibold">Commander</a>
+                </div>
+            </div>
+
+        </div> // Fin grille
+    </section> // Fin boutique
+
+    <!-- FOOTER --> // Pied de page
+    <footer class="bg-black text-white py-12 text-center"> // Fond noir
+        <h3 class="text-2xl font-bold mb-4 text-yellow-400 titre">Mr Aimé Yoka Boutique</h3> // Nom
+        <p>Brazzaville, République du Congo</p> // Adresse
+        <p>WhatsApp : +242 06 71 40 032</p> // Ton numéro
+        <p class="mt-6 text-gray-400">© 2026 Mr Aimé Yoka Boutique. Site créé par Jodrel Web</p> // Copyright
+    </footer> // Fin footer
+
+</body> // Fin corps
+</html> // Fin fichier
